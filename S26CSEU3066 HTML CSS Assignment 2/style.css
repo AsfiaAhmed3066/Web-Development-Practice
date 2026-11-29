@@ -1,0 +1,301 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+/* =======================
+   ROOT COLORS
+======================= */
+
+:root {
+    --bg: #0b0b10;
+    --card: rgba(255, 255, 255, 0.05);
+    --border: rgba(255, 255, 255, .08);
+    --text: #f3f4f6;
+    --muted: #a8adb8;
+    --accent: #73d0ff;
+    --accent2: #8b5cf6;
+}
+
+/* =======================
+   BODY
+======================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Space Grotesk", sans-serif;
+    color: var(--text);
+
+    background:
+        radial-gradient(circle at top left, #2b1158 0%, transparent 30%),
+        radial-gradient(circle at bottom right, #0058ff55 0%, transparent 30%),
+        #09090b;
+
+    min-height: 100vh;
+    padding: 70px 20px;
+}
+
+/* =======================
+   CARD
+======================= */
+
+.container {
+
+    max-width: 900px;
+    margin: auto;
+
+    background: var(--card);
+
+    backdrop-filter: blur(18px);
+
+    border: 1px solid var(--border);
+
+    border-radius: 30px;
+
+    padding: 50px;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, .45),
+        inset 0 1px rgba(255, 255, 255, .05);
+
+    transition: .5s;
+}
+
+.container:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 35px 80px rgba(0, 0, 0, .55);
+}
+
+/* =======================
+   IMAGE
+======================= */
+
+.profile-img {
+
+    width: 190px;
+    height: 190px;
+
+    display: block;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 4px solid rgba(255, 255, 255, .15);
+
+    transition: .5s;
+
+    box-shadow:
+        0 0 40px rgba(115, 208, 255, .25);
+}
+
+.profile-img:hover {
+
+    transform: scale(1.05);
+
+    box-shadow:
+        0 0 70px rgba(115, 208, 255, .55);
+}
+
+/* =======================
+   HEADINGS
+======================= */
+
+h1 {
+
+    text-align: center;
+
+    margin-top: 25px;
+
+    font-size: 3rem;
+
+    font-weight: 700;
+
+    letter-spacing: -1px;
+}
+
+h2 {
+
+    margin-bottom: 18px;
+
+    color: var(--accent);
+
+    font-size: 1.3rem;
+}
+
+/* =======================
+   TEXT
+======================= */
+
+.enrollment {
+
+    text-align: center;
+
+    margin: 18px 0 40px;
+
+    color: var(--muted);
+}
+
+p {
+
+    color: #d8d8d8;
+
+    line-height: 1.9;
+}
+
+/* =======================
+   SECTIONS
+======================= */
+
+section {
+
+    margin-top: 30px;
+
+    padding: 28px;
+
+    border-radius: 22px;
+
+    background: rgba(255, 255, 255, .03);
+
+    border: 1px solid rgba(255, 255, 255, .05);
+
+    transition: .35s;
+}
+
+section:hover {
+
+    transform: translateY(-5px);
+
+    border-color: rgba(115, 208, 255, .35);
+
+    background: rgba(255, 255, 255, .05);
+}
+
+/* =======================
+   LISTS
+======================= */
+
+ul {
+
+    list-style: none;
+}
+
+li {
+
+    margin: 14px 0;
+
+    padding: 12px 18px;
+
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, .04);
+
+    transition: .3s;
+}
+
+li:hover {
+
+    transform: translateX(8px);
+
+    background: rgba(115, 208, 255, .10);
+}
+
+/* =======================
+   LINKS
+======================= */
+
+a {
+
+    color: var(--accent);
+
+    text-decoration: none;
+
+    position: relative;
+
+    transition: .3s;
+}
+
+a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: -3px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: var(--accent);
+
+    transition: .35s;
+}
+
+a:hover {
+
+    color: white;
+}
+
+a:hover::after {
+
+    width: 100%;
+}
+
+/* =======================
+   SCROLLBAR
+======================= */
+
+::-webkit-scrollbar {
+
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: #2b2b38;
+
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: var(--accent);
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+
+@media(max-width:768px) {
+
+    .container {
+
+        padding: 28px;
+
+    }
+
+    h1 {
+
+        font-size: 2.2rem;
+
+    }
+
+    .profile-img {
+
+        width: 150px;
+        height: 150px;
+
+    }
+
+}
